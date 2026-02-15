@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landslide Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='script/script.js') }}"></script>
+</head>
+<body>
+    <header>
+        <h1>Landslide Detection System</h1>
+        <!-- <div id="datetime"></div> -->
+    </header>
+
+    <main>
+        <div class="container" style="width: 100%;">
+            <div class="left">
+                <h2>About Landslide Detection</h2>
+                <div class="section objective">
+                    <h2>Abstract</h2>
+                    <p>The objective of this project is to develop a system that can predict the likelihood of a landslide based on environmental factors such as rainfall, soil moisture, temperature, humidity, and seismic activity. By leveraging machine learning models, the system analyzes real-time data and provides early warning for potential landslides, allowing for timely intervention and risk mitigation.</p>
+                </div>
+                <div class="section problem">
+                    <h2>Problem</h2>
+                    <p>Landslides pose a significant risk to both life and property, especially in regions with frequent heavy rainfall and seismic activity. Predicting landslides can be challenging as it requires analyzing various environmental factors that can change rapidly. Without early detection, landslides can occur with little or no warning, causing devastation to communities and infrastructure.</p>
+                </div>
+                <div class="section solution">
+                    <h2>Solution</h2>
+                    <p>This project provides a machine learning-based solution that predicts landslides by analyzing key environmental parameters. The system uses a trained model to predict landslide occurrences, stores the data in a MySQL database, and triggers alerts when a landslide is detected. By continuously monitoring real-time data from sensors, the system can forecast potential risks and offer valuable insights to help prevent disasters.</p>
+                </div>
+                <p>Landslides are natural disasters that occur due to various factors like rainfall, earthquakes, and human activities. This system helps in real-time monitoring and early warning to prevent damage.</p>
+
+                <div class="button-container">
+                    <div class="radio-group">
+                        <label><input type="radio" name="rainfall" value="low"> low(10-39)</label><br>
+                        <label><input type="radio" name="rainfall" value="mediam"> mediam(40-89)</label><br>
+                        <label><input type="radio" name="rainfall" value="high"> high(90 above)</label><br>
+                        
+                    </div>
+   <button id="startMonitoring" >Start Monitoring</button> 
+   <button class="database-button" onclick="redirectToWeatherPage()">Forecast</button>
+
+   <a href="database_records.html"><button class="database-button" id="databaseButton">History Records</button></a>
+    <!-- <a href="../historypage/history.html"><button id="historyButton">History</button></a> -->
+</div>
+
+            </div>
+            <div class="right">
+                <img id="one" src="{{ url_for('static', filename='images/landslie_image.jpeg') }}" alt="Landslide Image">
+            </div>
+        </div>
+    </main>
+</body>
+<script src="../static/script/forcast.js"></script>
+</html>
+

@@ -1,0 +1,169 @@
+* {
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+  }
+  
+  body {
+    background-color: #003153;
+  }
+  
+  .content {
+    width: 100vw;
+    height: 100vh;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    height: fit-content;
+  }
+  
+  .content-body {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: white;
+  }
+  
+  .container {
+    width: 400px;
+    padding: 20px;
+    background-color: azure;
+    border-radius: 8px;
+  }
+  
+  /* -------------------------------Input Container Style---------------------------------- */
+  
+  .input-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #70e6f3;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .input-container .search {
+    width: 100%;
+    padding: 10px;
+    font-size: medium;
+    outline: none;
+    border: none;
+  }
+  
+  .input-container button {
+    width: 60px;
+    height: 40px;
+    border: none;
+    outline: none;
+    padding: 0;
+  }
+  
+  .input-container button:hover {
+    border: #f7fafa 1px solid;
+  }
+  
+  .input-container img {
+    width: 50px;
+    height: 40px;
+  }
+  
+  .input-container img:hover {
+    opacity: 0.8;
+    cursor: pointer;
+  }
+  
+  /* -----------------------------Weather Details Style-------------------------- */
+  
+  .weather {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .weather .weather-details {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 5px 0;
+  }
+  
+  .weather .day {
+    color: #ffd700;
+    font-size: 30px;
+    font-weight: 600;
+  }
+  
+  .weather-icon {
+    width: 200px;
+    height: 200px;
+    border-radius: 20px;
+  }
+  
+  .lan-long {
+    width: 50%;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 400;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .lan-long .two {
+    font-weight: 500;
+    margin-top: 3px;
+  }
+  
+  .lan,
+  .long {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* ---------------Humidity and Wind Speed--------------------- */
+  
+  .hum-wind {
+    width: 80%;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .hum-wind .two {
+    font-weight: 500;
+    margin-top: 3px;
+  }
+  
+  .hum,
+  .wind {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hum img,
+  .wind img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  .hum span,
+  .wind span {
+    margin-top: 10px;
+  }
+  
+  /* ---------------Error---------------------- */
+  .error-div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px 0;
+  }
+  

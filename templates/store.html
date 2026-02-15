@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landslide Monitoring</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/store.css') }}">
+    <script src="{{ url_for('static', filename='script/store.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Landslide Monitoring System</h1>
+        
+        <label>Moisture:</label>
+        <input type="number" id="moisture" required><br>
+
+        <label>Rainfall:</label>
+        <input type="number" id="rainfall" required><br>
+
+        <label>Vibration:</label>
+        <input type="number" id="vibration" required><br>
+
+        <label>Risk Level:</label>
+        <select id="risk">
+            <option value="Low">Low</option>
+            <option value="Moderate">Moderate</option>
+            <option value="High">High</option>
+        </select><br>
+
+        <button id="storeBtn">Store Data</button>
+        <button id="fetchBtn">Fetch Data</button>
+
+        <h2>Stored Data</h2>
+        <table id="dataTable">
+            <tr>
+                <th>Moisture</th>
+                <th>Rainfall</th>
+                <th>Vibration</th>
+                <th>Risk</th>
+                <th>Timestamp</th>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

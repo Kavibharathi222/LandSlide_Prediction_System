@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoring</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/montoring.css') }}">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- Include jQuery -->
+</head>
+<body>
+    <header>
+        <h1>Monitoring Page</h1>
+    </header>
+
+    <div class="container">
+        <!-- Table Section for Live Data -->
+        <h2>Real-Time Sensor Values</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Timestamp</th>
+                    <th>Rainfall (mm)</th>
+                    <th>Vibration</th>
+                    <th>Moisture</th>
+                    <th>Humidity</th>
+                    <th>Temperature</th>
+                    <th>Seismic Activity (Richter)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td id="timestamp">{{current_time}}</td>
+                    <td id="rainfall">--</td>
+                    <td id="vibration">--</td>
+                    <td id="moisture">--</td>
+                    <td id="humidity">{{humidity}}</td>
+                    <td id="temperature">{{temperature}}</td>
+                    <td id="seismic_activity">--</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Possibility Section -->
+        <div id="prediction" style="display: none;"></div>
+
+        <div class="possibility">
+            <h2>Possibility</h2>
+            <p id="prediction_text">Machine Learning is predicting...</p>
+        </div>
+
+        <!-- Buttons Section -->
+        <div class="button-container">
+            <a href="{{ url_for('index') }}">
+                <button class="database-button" id="databaseButton">GO BACK</button>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        function fetchLiveData() {
+    $.getJSON("/current_values", function(data) {
+        console.log("Received Data:", data); // DEBUG: Print data to console
+
+        if (data.error) {
+            console.log("Error fetching data:", data.error);
+            return;
+        }
+
+        // Ensure data contains all fields before updating the UI
+        $("#timestamp").text(data.timestamp || "--");
+        $("#rainfall").text(data.rainfall || "--");
+        $("#vibration").text(data.vibration || "--");  // Ensure vibration is correctly displayed
+        $("#moisture").text(data.moisture || "--");  // Ensure moisture is correctly displayed
+        $("#humidity").text(data.humidity || "--");
+        $("#temperature").text(data.temperature || "--");
+        $("#seismic_activity").text(data.seismic_activity || "--");
+
+        // Display Landslide Prediction
+        if (data.landslide_prediction === "Yes") {
+            $("#prediction").html("🚨 Landslide Prediction: Yes <br> 🔎 Reason: ⚠️ Environmental factors contributed").show();
+            $("#prediction").css("color", "red");
+        } else {
+            $("#prediction").html("✅ No Landslide Detected").show();
+            $("#prediction").css("color", "green");
+        }
+    });
+}
+    </script>
+</body>
+</html>

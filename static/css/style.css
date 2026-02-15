@@ -1,0 +1,187 @@
+/* Ensure page styling remains the same */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* No change */
+    color: black;
+    text-align: center;
+}
+
+/* Header Styling */
+header {
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    padding: 20px;
+    font-size: 22px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    animation: fadeInDown 1s ease-in-out;
+}
+
+#datetime {
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+/* Container with animation */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px auto;
+    /* max-width: 100%; */
+    max-width: 1200px;
+    /* background: white; */
+    padding: 30px;
+    border-radius: 12px;
+    /* box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.2); */
+    animation: fadeIn 1.5s ease-in-out;
+    
+}
+
+/* Left Section */
+.left {
+    flex: 1;
+    text-align: left;
+    padding: 20px;
+}
+
+.right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-left: 20px;
+}
+
+/* Enlarged Image */
+.right img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    border-radius: 12px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Image Hover Effect */
+.right img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Styled Start Monitoring Button */
+button {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    padding-left: 21px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 75, 43, 0.5);
+    /* animation: pulse 1.5s infinite; */
+}
+
+/* Add sufficient gap between two buttons */
+button + button {
+    margin-top: 30px; /* Adjust the gap between buttons */
+}
+
+/* Button Hover Effect */
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 3px 6px rgba(255, 75, 43, 0.8);
+}
+
+/* Button Click Effect */
+button:active {
+    transform: scale(0.95);
+}
+
+
+/* Keyframe Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* @keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    } 
+} */
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%
+    } 
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+/* Apply Typing Animation to Title */
+header h1 {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    font-size: 28px;
+    font-weight: bold;
+    animation: typing 3s steps(30, end) forwards;
+}
+
+
+#one{
+    height:923px;
+    
+    }
+
+    /* header{
+        background-color: white;
+        color: black;
+        box-shadow:none;
+    } */

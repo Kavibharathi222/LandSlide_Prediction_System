@@ -1,0 +1,217 @@
+/* Reset styles */
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body styling */
+body {
+    background: linear-gradient(120deg, #fdfbfb, #ebedee);
+    color: #333;
+    line-height: 1.6;
+    text-align: center;
+    animation: fadeIn 1s ease-in-out; /* Fade-in effect */
+}
+
+/* Container */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    animation: slideUp 1s ease-in-out;
+}
+
+/* Header styling */
+header {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    padding: 1.5rem;
+    text-align: center;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    animation: slideDown 1s ease-in-out; /* Slide-down effect */
+}
+
+/* Heading */
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Possibility Section */
+.possibility {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+    margin-top: 1rem;
+    animation: scaleUp 1s ease-in-out; /* Scale-up effect */
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    margin-top: 2rem;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    animation: fadeInUp 1s ease-in-out; /* Fade-in from bottom effect */
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    color: white;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: rgba(44, 62, 80, 0.1);
+    transition: 0.3s ease;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+/* Buttons */
+button {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 15px rgba(255, 75, 43, 0.5);
+    animation: pulse 1.5s infinite;
+}
+
+/* Back Button Styling */
+.back-button {
+    background: linear-gradient(135deg, #3498db, #1e90ff); /* Blue gradient */
+    box-shadow: 0 6px 12px rgba(52, 152, 219, 0.5);
+}
+
+.back-button:hover {
+    box-shadow: 0 8px 16px rgba(52, 152, 219, 0.8);
+}
+
+/* Stop Button Styling */
+.stop-button {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b); /* Red gradient */
+    box-shadow: 0 6px 12px rgba(255, 75, 43, 0.5);
+}
+
+.stop-button:hover {
+    box-shadow: 0 8px 16px rgba(255, 75, 43, 0.8);
+}
+
+/* Button Hover Effect */
+button:hover {
+    transform: scale(1.08);
+}
+
+/* Button Click Effect */
+button:active {
+    transform: scale(0.96);
+}
+
+/* ------------------ */
+/* Keyframe Animations */
+/* ------------------ */
+
+/* Fade-in effect */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Slide-down animation for header */
+@keyframes slideDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Scale-up effect for possibility box */
+@keyframes scaleUp {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Fade-in from bottom for table */
+@keyframes fadeInUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Button Pulse effect */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Slide-up effect for the container */
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+

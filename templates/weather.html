@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/forecast.css') }}">
+    <style>
+        img{
+            width: 100px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="content">
+    <div class="content-body">
+        <div class="container">
+            <h2>Weather App</h2>
+
+            <div class="input-container">
+                <input type="text" id="cityInput" class="search" placeholder="Enter city name">
+                <button onclick="fetchWeather()">
+                    <img src="{{ url_for('static', filename='images/search-icon.png') }}" alt="Search">
+                </button>
+            </div>
+
+            <div id="weather-info" class="weather">
+                <!-- Weather details will be updated here dynamically -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script/forcast.js') }}"></script>
+</body>
+</html>

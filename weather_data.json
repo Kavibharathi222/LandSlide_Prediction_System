@@ -1,0 +1,9 @@
+{
+    "temperature": 21.23,
+    "city": "Karur",
+    "humidity": 87,
+    "latitude": 10.95,
+    "longitude": 78.0833,
+    "wind_speed": 2.24,
+    "description": "clear sky"
+}
